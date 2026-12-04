@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0125-valid-palindrome) |
 | [0093-restore-ip-addresses](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0093-restore-ip-addresses) |
+| [0139-word-break](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0139-word-break) |
 ## Array
 |  |
 | ------- |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0078-subsets) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0139-word-break](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0139-word-break) |
 ## Two Pointers
 |  |
 | ------- |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0202-happy-number](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0202-happy-number) |
 | [0141-linked-list-cycle](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0141-linked-list-cycle) |
+| [0139-word-break](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0139-word-break) |
 ## Math
 |  |
 | ------- |
@@ -133,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0120-triangle](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0139-word-break](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0139-word-break) |
 ## Backtracking
 |  |
 | ------- |
@@ -214,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0139-word-break) |
 ## Stack
 |  |
 | ------- |
@@ -352,4 +357,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0202-happy-number](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0202-happy-number) |
 | [0141-linked-list-cycle](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0141-linked-list-cycle) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
