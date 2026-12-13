@@ -224,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0071-simplify-path](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0144-binary-tree-preorder-traversal) |
 ## Tree
 |  |
 | ------- |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0098-validate-binary-search-tree) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0113-path-sum-ii](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0113-path-sum-ii) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0144-binary-tree-preorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0098-validate-binary-search-tree](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0098-validate-binary-search-tree) |
 | [0113-path-sum-ii](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0113-path-sum-ii) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0144-binary-tree-preorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
@@ -269,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0098-validate-binary-search-tree) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0113-path-sum-ii](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0113-path-sum-ii) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0144-binary-tree-preorder-traversal) |
 ## Combinatorics
 |  |
 | ------- |
