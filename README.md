@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0202-happy-number](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0202-happy-number) |
 | [0141-linked-list-cycle](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
 ## Greedy
 |  |
 | ------- |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0202-happy-number) |
 | [0141-linked-list-cycle](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0141-linked-list-cycle) |
 | [0139-word-break](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0139-word-break) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
 ## Math
 |  |
 | ------- |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0061-rotate-list) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
 ## Recursion
 |  |
 | ------- |
