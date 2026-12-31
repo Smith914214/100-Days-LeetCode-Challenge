@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0125-valid-palindrome) |
 | [0093-restore-ip-addresses](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0093-restore-ip-addresses) |
 | [0139-word-break](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0139-word-break) |
+| [0168-excel-sheet-column-title](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0168-excel-sheet-column-title) |
 ## Array
 |  |
 | ------- |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0089-gray-code](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0096-unique-binary-search-trees) |
 | [0202-happy-number](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0202-happy-number) |
+| [0168-excel-sheet-column-title](https://github.com/Smith914214/100-Days-LeetCode-Challenge/tree/master/0168-excel-sheet-column-title) |
 ## Sorting
 |  |
 | ------- |
